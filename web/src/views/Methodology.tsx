@@ -193,24 +193,24 @@ export function Methodology() {
           <a href="https://api.notabene.id/v1/assets/assets" target="_blank" rel="noreferrer noopener" className="text-accent hover:underline">
             Notabene registry
           </a>
-          , a live Travel Rule map of 304 networks and more than 3,600 assets that also carries each
+          , a live Travel Rule map of 310 networks and 3,650 assets that also carries each
           asset's identifier in other providers' namespaces. Both the analytics-coverage and Travel
-          Rule ratings are now sourced from it. TON's mapped assets moved from 13 to 14 since our
+          Rule ratings are now sourced from it. TON's mapped assets stand at 14, unchanged since our
           last check. Firo, the other chain rated here, still does not appear in it at all; its only
           near match is a Binance-Peg wrapped version listed under BNB Chain.
         </p>
         <p className="sans mt-2 max-w-3xl text-xs leading-relaxed text-faint">
-          One further caution about that registry, found this week by counting its values rather
-          than trusting the fill rate alone. Its Chainalysis field is filled in for 98% of assets, so
-          it says nothing about what Chainalysis covers and is not used here. Its Elliptic field
-          looked more promising at a 74% fill rate, which is why the coverage ratings on this site
-          cite the asset counts it gives per chain. A direct count of that field's values found that
-          about 99% of the filled ones, checked across chains including Bitcoin, Ethereum, Tron and
-          TON, repeat one identical placeholder value rather than naming anything specific to
-          Elliptic. It gives no chain-specific signal, so it cannot separate a thinly covered chain
-          from a deeply covered one. The per-chain "N Elliptic asset identifiers" figures quoted
-          elsewhere on this site should be read as unverified until each one is checked against a
-          metric that varies by chain.
+          One further caution about that registry, found by counting its values rather
+          than trusting the fill rate alone, and unchanged on this check. Its Chainalysis field is
+          filled in for 98.7% of assets, so it says nothing about what Chainalysis covers and is not
+          used here. Its Elliptic field looked more promising at a 74.7% fill rate, which is why the
+          coverage ratings on this site cite the asset counts it gives per chain. A direct count of
+          that field's values found that about 99% of the filled ones, checked across chains
+          including Bitcoin, Ethereum, Tron and TON, repeat one identical placeholder value rather
+          than naming anything specific to Elliptic. It gives no chain-specific signal, so it cannot
+          separate a thinly covered chain from a deeply covered one. The per-chain "N Elliptic asset
+          identifiers" figures quoted elsewhere on this site should be read as unverified until each
+          one is checked against a metric that varies by chain.
         </p>
       </div>
 

@@ -39,6 +39,38 @@ export const ACTION_LABEL: Record<ActionKind, string> = {
 
 export const CHANGELOG: ChangeEntry[] = [
   {
+    date: "2026-12-07",
+    kind: "rating",
+    title: "Robinhood Chain's no-record illicit rating moved to caution; a $18.43m rug-pull operation and a $2m exchange bug are now a record",
+    detail:
+      "Robinhood Chain's illicit-exposure rating carried a no-record clear level because the chain was too young, as at 18 August 2026, for a track record either way. Two measured incidents since then end that: an on-chain investigation, corroborated in part by The Block, traced $18.43m across 53 memecoin launches between July and September 2026 to a single rug-pull operation that exploited an anti-sniping tax exemption on the Pons V2 launch platform, and an accounting bug on the Arcus exchange let a user withdraw about $2m on 9 and 10 November 2026, patched within an hour and reimbursed from the Arcus treasury with no user balances affected. The level moves from clear (no-record) to caution; the chain's value locked, re-checked against DefiLlama, is now about $930m, up from the $540m recorded at the chain's two-month mark.",
+    chains: ["robinhood"],
+  },
+  {
+    date: "2026-12-07",
+    kind: "correction",
+    title: "Plasma's value-locked figure fell further against DefiLlama",
+    detail:
+      "Plasma's value locked, re-checked against DefiLlama, is now about $0.4bn, down further from the $0.7bn recorded at the last check and from the $2bn peak. No factor level changes; it is an exposure-scale figure.",
+    chains: ["plasma"],
+  },
+  {
+    date: "2026-12-07",
+    kind: "correction",
+    title: "Stablecoin supply figures for Tron, Solana, BNB Chain and Hyperliquid updated against DefiLlama",
+    detail:
+      "Checked against DefiLlama's live stablecoin-by-chain figures: Tron's supply is about $93bn (was $94bn), now roughly 34% of all stablecoins against a total market that grew faster than Tron's own balance (was 32%); Solana fell from about $15bn to about $12bn; BNB Chain fell from about $13bn to about $12.5bn; Hyperliquid fell from about $6.7bn to about $5.8bn, still larger than Base ($4.9bn) or Arbitrum ($3.4bn), so that comparison still holds. No factor level changes; these are exposure-scale figures.",
+    chains: ["tron", "solana", "bnb", "hyperliquid"],
+  },
+  {
+    date: "2026-12-07",
+    kind: "correction",
+    title: "Notabene registry counts had drifted on 18 chains; the per-chain figures are refreshed",
+    detail:
+      "A full recount against the live Notabene registry (310 networks, 3,650 assets, up from 304 and more than 3,600 at the last check) found the per-chain asset counts quoted in the coverage and Travel Rule rationales had drifted upward on 18 chains, most by normal registry growth: Ethereum (1596 to 1654 Elliptic identifiers, 1752 to 1810 Travel Rule assets), Base (28 to 48; 74 to 94), Arbitrum One (42 to 52; 62 to 72), OP Mainnet (16 to 19; 21 to 24), Polygon PoS (156 to 165; 168 to 177), Avalanche C-Chain (30 to 31; 40 to 41), Stellar (13 to 18; 17 to 22), Tron (27 to 28; 28 to 29), Solana (202 to 219; 284 to 301), BNB Chain (190 to 234; 276 to 320), Sui (8 to 11; 25 to 28), Mantle (0 to 2; 3 to 5), Celo (10 to 12 on both figures), Tempo (0 to 1; 3 to 4), Plasma (0 to 1; 2 to 3), Hyperliquid (4 to 7 on both figures), Monad (0 to 1; 4 to 5) and Robinhood Chain (3 to 7 Travel Rule assets, also corrected in its stat row). No factor level moved; the registry's own fill-rate caution, including the finding that 99% of filled Elliptic-field values repeat one placeholder rather than naming a chain, is unchanged and is restated on the Method page with its exact fill rates (98.7% Chainalysis, 74.7% Elliptic). `reviewed` is bumped on the 18 chains whose figures moved.",
+    chains: ["ethereum", "base", "arbitrum", "optimism", "polygon", "avalanche", "stellar", "tron", "solana", "bnb", "sui", "mantle", "celo", "tempo", "plasma", "hyperliquid", "monad", "robinhood"],
+  },
+  {
     date: "2026-11-09",
     kind: "coverage",
     title: "Arc added: Circle's public mainnet opened in September, and this site had it as announced-only",

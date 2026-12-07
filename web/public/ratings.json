@@ -128,7 +128,7 @@
    "ticker": "ETH",
    "category": "l1",
    "asAt": "2026-08-18",
-   "reviewed": "2026-07-15",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -137,7 +137,7 @@
     },
     "coverage": {
      "level": "clear",
-     "rationale": "Full coverage and attribution across all major providers. Notabene's registry maps 1596 Elliptic asset identifiers here, the deepest tier.",
+     "rationale": "Full coverage and attribution across all major providers. Notabene's registry maps 1654 Elliptic asset identifiers here, the deepest tier.",
      "basis": "observed"
     },
     "illicit": {
@@ -152,7 +152,7 @@
     },
     "travelRule": {
      "level": "clear",
-     "rationale": "Listed in Notabene's Travel Rule registry with 1752 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
+     "rationale": "Listed in Notabene's Travel Rule registry with 1810 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
      "basis": "observed"
     },
     "accountability": {
@@ -183,7 +183,7 @@
    "ticker": "BASE",
    "category": "l2",
    "asAt": "2026-08-18",
-   "reviewed": "2026-07-28",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -192,7 +192,7 @@
     },
     "coverage": {
      "level": "clear",
-     "rationale": "Covered by the major providers alongside the other large EVM L2s. Notabene's registry maps 28 Elliptic asset identifiers here.",
+     "rationale": "Covered by the major providers alongside the other large EVM L2s. Notabene's registry maps 48 Elliptic asset identifiers here.",
      "basis": "observed"
     },
     "illicit": {
@@ -207,7 +207,7 @@
     },
     "travelRule": {
      "level": "clear",
-     "rationale": "Listed in Notabene's Travel Rule registry with 74 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
+     "rationale": "Listed in Notabene's Travel Rule registry with 94 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
      "basis": "observed"
     },
     "accountability": {
@@ -238,7 +238,7 @@
    "ticker": "ARB",
    "category": "l2",
    "asAt": "2026-08-18",
-   "reviewed": "2026-07-28",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -247,7 +247,7 @@
     },
     "coverage": {
      "level": "clear",
-     "rationale": "Covered by the major analytics providers. Notabene's registry maps 42 Elliptic asset identifiers here.",
+     "rationale": "Covered by the major analytics providers. Notabene's registry maps 52 Elliptic asset identifiers here.",
      "basis": "observed"
     },
     "illicit": {
@@ -262,7 +262,7 @@
     },
     "travelRule": {
      "level": "clear",
-     "rationale": "Listed in Notabene's Travel Rule registry with 62 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
+     "rationale": "Listed in Notabene's Travel Rule registry with 72 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
      "basis": "observed"
     },
     "accountability": {
@@ -293,7 +293,7 @@
    "ticker": "OP",
    "category": "l2",
    "asAt": "2026-08-18",
-   "reviewed": "2026-07-28",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -302,7 +302,7 @@
     },
     "coverage": {
      "level": "clear",
-     "rationale": "Covered by the major analytics providers. Notabene's registry maps 16 Elliptic asset identifiers here.",
+     "rationale": "Covered by the major analytics providers. Notabene's registry maps 19 Elliptic asset identifiers here.",
      "basis": "observed"
     },
     "illicit": {
@@ -317,7 +317,7 @@
     },
     "travelRule": {
      "level": "clear",
-     "rationale": "Listed in Notabene's Travel Rule registry with 21 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
+     "rationale": "Listed in Notabene's Travel Rule registry with 24 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
      "basis": "observed"
     },
     "accountability": {
@@ -348,7 +348,7 @@
    "ticker": "POL",
    "category": "l1",
    "asAt": "2026-08-18",
-   "reviewed": "2026-07-15",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -357,7 +357,7 @@
     },
     "coverage": {
      "level": "clear",
-     "rationale": "Covered by the major analytics providers. Notabene's registry maps 156 Elliptic asset identifiers here, the deepest tier.",
+     "rationale": "Covered by the major analytics providers. Notabene's registry maps 165 Elliptic asset identifiers here, the deepest tier.",
      "basis": "observed"
     },
     "illicit": {
@@ -372,7 +372,7 @@
     },
     "travelRule": {
      "level": "clear",
-     "rationale": "Listed in Notabene's Travel Rule registry with 168 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
+     "rationale": "Listed in Notabene's Travel Rule registry with 177 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
      "basis": "observed"
     },
     "accountability": {
@@ -403,7 +403,7 @@
    "ticker": "AVAX",
    "category": "l1",
    "asAt": "2026-08-18",
-   "reviewed": "2026-07-15",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -412,7 +412,7 @@
     },
     "coverage": {
      "level": "clear",
-     "rationale": "Covered by the major analytics providers. Notabene's registry maps 30 Elliptic asset identifiers here.",
+     "rationale": "Covered by the major analytics providers. Notabene's registry maps 31 Elliptic asset identifiers here.",
      "basis": "observed"
     },
     "illicit": {
@@ -427,7 +427,7 @@
     },
     "travelRule": {
      "level": "clear",
-     "rationale": "Listed in Notabene's Travel Rule registry with 40 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
+     "rationale": "Listed in Notabene's Travel Rule registry with 41 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
      "basis": "observed"
     },
     "accountability": {
@@ -513,7 +513,7 @@
    "ticker": "XLM",
    "category": "payment",
    "asAt": "2026-08-18",
-   "reviewed": "2026-07-15",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -522,7 +522,7 @@
     },
     "coverage": {
      "level": "clear",
-     "rationale": "Covered by the major analytics providers. Notabene's registry maps 13 Elliptic asset identifiers here.",
+     "rationale": "Covered by the major analytics providers. Notabene's registry maps 18 Elliptic asset identifiers here.",
      "basis": "observed"
     },
     "illicit": {
@@ -537,7 +537,7 @@
     },
     "travelRule": {
      "level": "clear",
-     "rationale": "Listed in Notabene's Travel Rule registry, though only 17 assets are mapped, so coverage is narrower than on the volume rails.",
+     "rationale": "Listed in Notabene's Travel Rule registry, though only 22 assets are mapped, so coverage is narrower than on the volume rails.",
      "basis": "observed"
     },
     "accountability": {
@@ -568,7 +568,7 @@
    "ticker": "TRX",
    "category": "l1",
    "asAt": "2026-08-18",
-   "reviewed": "2026-11-02",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -577,7 +577,7 @@
     },
     "coverage": {
      "level": "clear",
-     "rationale": "Covered by the major analytics providers. Notabene's registry maps 27 Elliptic asset identifiers here.",
+     "rationale": "Covered by the major analytics providers. Notabene's registry maps 28 Elliptic asset identifiers here.",
      "basis": "observed"
     },
     "illicit": {
@@ -592,7 +592,7 @@
     },
     "travelRule": {
      "level": "caution",
-     "rationale": "Listed in Notabene's Travel Rule registry with 28 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
+     "rationale": "Listed in Notabene's Travel Rule registry with 29 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
      "basis": "observed"
     },
     "accountability": {
@@ -623,7 +623,7 @@
    "ticker": "SOL",
    "category": "l1",
    "asAt": "2026-08-18",
-   "reviewed": "2026-11-02",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -632,7 +632,7 @@
     },
     "coverage": {
      "level": "clear",
-     "rationale": "Now covered by the major analytics providers. Notabene's registry maps 202 Elliptic asset identifiers here, the deepest tier.",
+     "rationale": "Now covered by the major analytics providers. Notabene's registry maps 219 Elliptic asset identifiers here, the deepest tier.",
      "basis": "observed"
     },
     "illicit": {
@@ -647,7 +647,7 @@
     },
     "travelRule": {
      "level": "caution",
-     "rationale": "Listed in Notabene's Travel Rule registry with 284 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
+     "rationale": "Listed in Notabene's Travel Rule registry with 301 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
      "basis": "observed"
     },
     "accountability": {
@@ -678,7 +678,7 @@
    "ticker": "BNB",
    "category": "l1",
    "asAt": "2026-08-18",
-   "reviewed": "2026-11-02",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -687,7 +687,7 @@
     },
     "coverage": {
      "level": "clear",
-     "rationale": "Covered by the major analytics providers. Notabene's registry maps 190 Elliptic asset identifiers here, the deepest tier.",
+     "rationale": "Covered by the major analytics providers. Notabene's registry maps 234 Elliptic asset identifiers here, the deepest tier.",
      "basis": "observed"
     },
     "illicit": {
@@ -702,7 +702,7 @@
     },
     "travelRule": {
      "level": "caution",
-     "rationale": "Listed in Notabene's Travel Rule registry with 276 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
+     "rationale": "Listed in Notabene's Travel Rule registry with 320 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
      "basis": "observed"
     },
     "accountability": {
@@ -1008,7 +1008,7 @@
    "ticker": "SUI",
    "category": "l1",
    "asAt": "2026-08-18",
-   "reviewed": "2026-07-15",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -1017,7 +1017,7 @@
     },
     "coverage": {
      "level": "caution",
-     "rationale": "A newer Move chain; coverage is thinner than for the large chains. Notabene's registry maps 8 Elliptic asset identifiers here.",
+     "rationale": "A newer Move chain; coverage is thinner than for the large chains. Notabene's registry maps 11 Elliptic asset identifiers here.",
      "basis": "observed"
     },
     "illicit": {
@@ -1032,7 +1032,7 @@
     },
     "travelRule": {
      "level": "caution",
-     "rationale": "Listed in Notabene's Travel Rule registry with 25 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
+     "rationale": "Listed in Notabene's Travel Rule registry with 28 assets mapped, so messaging tooling exists for the assets a firm is likely to meet.",
      "basis": "observed"
     },
     "accountability": {
@@ -1472,7 +1472,7 @@
     },
     "travelRule": {
      "level": "caution",
-     "rationale": "Listed in Notabene's Travel Rule registry, though only 3 assets are mapped, so coverage is narrower than on the volume rails.",
+     "rationale": "Listed in Notabene's Travel Rule registry, though only 5 assets are mapped, so coverage is narrower than on the volume rails.",
      "basis": "observed"
     },
     "accountability": {
@@ -1998,7 +1998,7 @@
    "ticker": "MNT",
    "category": "l2",
    "asAt": "2026-08-18",
-   "reviewed": "2026-07-15",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -2007,7 +2007,7 @@
     },
     "coverage": {
      "level": "caution",
-     "rationale": "Covered, but attribution is thinner than for the largest L2s. Notabene's registry maps no Elliptic asset identifiers for it, which is consistent with thinner attribution.",
+     "rationale": "Covered, but attribution is thinner than for the largest L2s. Notabene's registry maps 2 Elliptic asset identifiers for it, which is consistent with thinner attribution.",
      "basis": "observed"
     },
     "illicit": {
@@ -2022,7 +2022,7 @@
     },
     "travelRule": {
      "level": "caution",
-     "rationale": "Listed in Notabene's Travel Rule registry, though only 3 assets are mapped, so coverage is narrower than on the volume rails.",
+     "rationale": "Listed in Notabene's Travel Rule registry, though only 5 assets are mapped, so coverage is narrower than on the volume rails.",
      "basis": "observed"
     },
     "accountability": {
@@ -2383,7 +2383,7 @@
    "ticker": "TEMPO",
    "category": "payment",
    "asAt": "2026-08-18",
-   "reviewed": "2026-07-29",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -2392,7 +2392,7 @@
     },
     "coverage": {
      "level": "caution",
-     "rationale": "Reached mainnet in March 2026, so attribution depth at the major analytics providers is still building. Notabene's registry maps no Elliptic asset identifiers for it, which is consistent with thinner attribution.",
+     "rationale": "Reached mainnet in March 2026, so attribution depth at the major analytics providers is still building. Notabene's registry maps 1 Elliptic asset identifier for it, which is consistent with thinner attribution.",
      "basis": "observed"
     },
     "illicit": {
@@ -2407,7 +2407,7 @@
     },
     "travelRule": {
      "level": "caution",
-     "rationale": "Listed in Notabene's Travel Rule registry, though only 3 assets are mapped, so coverage is narrower than on the volume rails.",
+     "rationale": "Listed in Notabene's Travel Rule registry, though only 4 assets are mapped, so coverage is narrower than on the volume rails.",
      "basis": "observed"
     },
     "accountability": {
@@ -2438,7 +2438,7 @@
    "ticker": "XPL",
    "category": "payment",
    "asAt": "2026-08-18",
-   "reviewed": "2026-07-28",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -2447,7 +2447,7 @@
     },
     "coverage": {
      "level": "caution",
-     "rationale": "Launched in late 2025, so attribution and entity labelling are thinner than on the established stablecoin rails. Notabene's registry maps no Elliptic asset identifiers for it, which is consistent with thinner attribution.",
+     "rationale": "Launched in late 2025, so attribution and entity labelling are thinner than on the established stablecoin rails. Notabene's registry maps 1 Elliptic asset identifier for it, which is consistent with thinner attribution.",
      "basis": "observed"
     },
     "illicit": {
@@ -2462,7 +2462,7 @@
     },
     "travelRule": {
      "level": "caution",
-     "rationale": "Listed in Notabene's Travel Rule registry, though only 2 assets are mapped, so coverage is narrower than on the volume rails.",
+     "rationale": "Listed in Notabene's Travel Rule registry, though only 3 assets are mapped, so coverage is narrower than on the volume rails.",
      "basis": "observed"
     },
     "accountability": {
@@ -2493,7 +2493,7 @@
    "ticker": "HYPE",
    "category": "l1",
    "asAt": "2026-08-18",
-   "reviewed": "2026-11-09",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -2502,7 +2502,7 @@
     },
     "coverage": {
      "level": "caution",
-     "rationale": "Covered less deeply than the established L1s, and the exchange-native data model does not map neatly onto standard address-level attribution. Notabene's registry maps 4 Elliptic asset identifiers here.",
+     "rationale": "Covered less deeply than the established L1s, and the exchange-native data model does not map neatly onto standard address-level attribution. Notabene's registry maps 7 Elliptic asset identifiers here.",
      "basis": "observed"
     },
     "illicit": {
@@ -2517,7 +2517,7 @@
     },
     "travelRule": {
      "level": "caution",
-     "rationale": "Listed in Notabene's Travel Rule registry, though only 4 assets are mapped, so coverage is narrower than on the volume rails.",
+     "rationale": "Listed in Notabene's Travel Rule registry, though only 7 assets are mapped, so coverage is narrower than on the volume rails.",
      "basis": "observed"
     },
     "accountability": {
@@ -2658,7 +2658,7 @@
    "ticker": "CELO",
    "category": "payment",
    "asAt": "2026-08-18",
-   "reviewed": "2026-07-29",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -2667,7 +2667,7 @@
     },
     "coverage": {
      "level": "caution",
-     "rationale": "Indexed but with thinner attribution than the main Ethereum rails, and the L1 to L2 migration split its historic data. Notabene's registry maps 10 Elliptic asset identifiers here.",
+     "rationale": "Indexed but with thinner attribution than the main Ethereum rails, and the L1 to L2 migration split its historic data. Notabene's registry maps 12 Elliptic asset identifiers here.",
      "basis": "observed"
     },
     "illicit": {
@@ -2682,7 +2682,7 @@
     },
     "travelRule": {
      "level": "clear",
-     "rationale": "Listed in Notabene's Travel Rule registry, though only 10 assets are mapped, so coverage is narrower than on the volume rails.",
+     "rationale": "Listed in Notabene's Travel Rule registry, though only 12 assets are mapped, so coverage is narrower than on the volume rails.",
      "basis": "observed"
     },
     "accountability": {
@@ -2768,7 +2768,7 @@
    "ticker": "MON",
    "category": "l1",
    "asAt": "2026-08-18",
-   "reviewed": "2026-08-31",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -2777,7 +2777,7 @@
     },
     "coverage": {
      "level": "caution",
-     "rationale": "Too new for established attribution depth at the major providers. Notabene's registry maps no Elliptic asset identifiers for it, which is consistent with thinner attribution.",
+     "rationale": "Too new for established attribution depth at the major providers. Notabene's registry maps 1 Elliptic asset identifier for it, which is consistent with thinner attribution.",
      "basis": "observed"
     },
     "illicit": {
@@ -2792,7 +2792,7 @@
     },
     "travelRule": {
      "level": "caution",
-     "rationale": "Listed in Notabene's Travel Rule registry, though only 4 assets are mapped, so coverage is narrower than on the volume rails.",
+     "rationale": "Listed in Notabene's Travel Rule registry, though only 5 assets are mapped, so coverage is narrower than on the volume rails.",
      "basis": "observed"
     },
     "accountability": {
@@ -2933,7 +2933,7 @@
    "ticker": "RHC",
    "category": "l2",
    "asAt": "2026-08-18",
-   "reviewed": "2026-08-18",
+   "reviewed": "2026-12-07",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -2946,9 +2946,9 @@
      "basis": "observed"
     },
     "illicit": {
-     "level": "clear",
-     "rationale": "Mainnet opened in July 2026; nobody has measured a track record yet.",
-     "basis": "no-record"
+     "level": "caution",
+     "rationale": "An on-chain investigation, corroborated in part by The Block, traced $18.43m across 53 memecoin launches between July and September 2026 to a single rug-pull operation that exploited an anti-sniping tax exemption on the Pons V2 launch platform. Separately, an accounting bug on the Arcus exchange let a user withdraw about $2m on 9 and 10 November 2026, patched within an hour and reimbursed from treasury with no user balances affected. Both are a record where there was none before, short of a measured concentration against total chain volume.",
+     "basis": "observed"
     },
     "controls": {
      "level": "caution",
@@ -2957,7 +2957,7 @@
     },
     "travelRule": {
      "level": "caution",
-     "rationale": "Listed in Notabene's Travel Rule registry with only 3 assets mapped, so identity tooling is early.",
+     "rationale": "Listed in Notabene's Travel Rule registry with 7 assets mapped, up from 3, so identity tooling is still early.",
      "basis": "observed"
     },
     "accountability": {
@@ -2972,9 +2972,9 @@
     }
    },
    "balanced": {
-    "score": 26,
-    "grade": "B",
-    "band": "established"
+    "score": 34,
+    "grade": "C",
+    "band": "conditional"
    },
    "exposure": {
     "tier": "emerging",
