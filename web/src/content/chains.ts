@@ -82,6 +82,8 @@ const S = {
   llamaCronos: { name: "DefiLlama, Cronos value locked (live)", url: "https://defillama.com/chain/Cronos", kind: "primary" } as Source,
 
   coindeskTempo: { name: "Tempo mainnet goes live, via CoinDesk", url: "https://www.coindesk.com/tech/2026/03/18/stripe-led-payments-blockchain-tempo-goes-live-with-protocol-for-ai-agents", kind: "secondary" } as Source,
+  stableLaunch: { name: "Stable, a Bitfinex-backed Layer 1 using Tether's USDT for gas, launches mainnet and native token, via The Block", url: "https://www.theblock.co/post/381688/stable-launches-mainnet-native-token-foundation", kind: "secondary" } as Source,
+  codexUsdc: { name: "Circle, USDC and CCTP V2 now live on Codex", url: "https://www.circle.com/blog/now-available-usdc-and-cctp-v2-on-codex", kind: "primary" } as Source,
   ledgerTempo: { name: "Stripe and Paradigm launch Tempo, via Ledger Insights", url: "https://www.ledgerinsights.com/stripe-paradigm-launch-tempo-blockchain-alongside-machine-payments-standard/", kind: "secondary" } as Source,
   tempoSite: { name: "Tempo, the project's own documentation", url: "https://tempo.xyz/", kind: "primary" } as Source,
   llamaPlasma: { name: "DefiLlama, Plasma value locked (live)", url: "https://defillama.com/chain/Plasma", kind: "primary" } as Source,
@@ -409,7 +411,7 @@ export const CHAINS: Chain[] = [
     exposure: {
       tier: "mainstream",
       where: "The single largest USDT settlement rail, so it appears in payment and remittance flows whether or not a firm chose it.",
-      scale: { label: "Stablecoin supply", value: "About $93bn, roughly 34% of all stablecoins", level: "elevated", source: S.llamaStables },
+      scale: { label: "Stablecoin supply", value: "About $92bn, roughly 33% of all stablecoins", level: "elevated", source: S.llamaStables },
     },
     residual: {
       note: "The freeze record is the strongest here and it is also reactive: value moves first and is frozen afterwards, which makes it a recovery mechanism, arriving after the fact.",
@@ -436,14 +438,14 @@ export const CHAINS: Chain[] = [
       adverseMedia: { level: "elevated", rationale: "The founder has sat in sustained adverse reporting since the SEC's 2023 fraud and wash-trading suit, and the 2026 resolution, in which the claims were dismissed and one company paid a $10m penalty, drew further coverage of its own.", sources: [S.secTronCharged, S.sunSettlement] },
     },
     asAt: AS_AT,
-    reviewed: "2026-12-07",
+    reviewed: "2026-12-14",
   },
   {
     id: "solana", name: "Solana", ticker: "SOL", category: "l1",
     exposure: {
       tier: "mainstream",
       where: "Large stablecoin and consumer payment volumes, and near-universal exchange support.",
-      scale: { label: "Stablecoin supply", value: "About $12bn", level: "caution", source: S.llamaStables },
+      scale: { label: "Stablecoin supply", value: "About $13bn", level: "caution", source: S.llamaStables },
     },
     residual: {
       note: "Token Extensions give freeze and delegate powers only where an issuer chose to enable them, so the control you assume for USDC does not carry to the wider token set.",
@@ -469,14 +471,14 @@ export const CHAINS: Chain[] = [
       adverseMedia: { level: "clear", rationale: "The 2022 collapse of the ecosystem's largest backer drew years of coverage, but the reporting concerned the exchange, and no comparable coverage attaches to the foundation or core developers today.", sources: [] },
     },
     asAt: AS_AT,
-    reviewed: "2026-12-07",
+    reviewed: "2026-12-14",
   },
   {
     id: "bnb", name: "BNB Chain", ticker: "BNB", category: "l1",
     exposure: {
       tier: "mainstream",
       where: "Very high retail transaction counts, so it turns up in customer activity even where a firm has not deployed on it.",
-      scale: { label: "Stablecoin supply", value: "About $12.5bn", level: "caution", source: S.llamaStables },
+      scale: { label: "Stablecoin supply", value: "About $13bn", level: "caution", source: S.llamaStables },
     },
     residual: {
       note: "Very high transaction counts and a long tail of low-quality tokens make baselining hard, so monitoring thresholds tuned on other chains will not transfer.",
@@ -502,7 +504,7 @@ export const CHAINS: Chain[] = [
       adverseMedia: { level: "caution", rationale: "Binance's 2023 guilty plea to US Bank Secrecy Act and sanctions charges, and the monitorship that followed, keep the operator in adverse reporting, though the case itself is resolved.", sources: [S.dojBinance] },
     },
     asAt: AS_AT,
-    reviewed: "2026-12-07",
+    reviewed: "2026-12-14",
   },
   {
     id: "ton", name: "TON", ticker: "TON", category: "l1",
@@ -1422,7 +1424,7 @@ export const CHAINS: Chain[] = [
     exposure: {
       tier: "mainstream",
       where: "Customer trading activity. It holds one of the largest concentrations of USDC of any venue outside Ethereum, so it shows up in transaction monitoring whether or not a firm services it.",
-      scale: { label: "Stablecoin supply", value: "About $5.8bn, larger than Base or Arbitrum", level: "caution", source: S.llamaStables },
+      scale: { label: "Stablecoin supply", value: "About $5.7bn, larger than Base or Arbitrum", level: "caution", source: S.llamaStables },
     },
     residual: {
       note: "Everything rests on one collateral asset and one unregulated operator, so a single issuer decision or a single enforcement action changes the whole picture at once.",
@@ -1450,7 +1452,7 @@ export const CHAINS: Chain[] = [
       adverseMedia: { level: "caution", rationale: "Two US market infrastructures pressed the CFTC in 2026 to scrutinise the venue over manipulation risks, and in September the House Oversight Committee opened its own document request to a named co-founder over a large, precisely timed margin position, as part of a wider insider-trading inquiry into prediction markets. Both lines of scrutiny remain open.", sources: [S.hyperliquidScrutiny, S.hyperliquidOversight] },
     },
     asAt: AS_AT,
-    reviewed: "2026-12-07",
+    reviewed: "2026-12-14",
   },
   {
     id: "unichain", name: "Unichain", ticker: "UNI", category: "l2",
@@ -1768,10 +1770,16 @@ export const CHAINS: Chain[] = [
  */
 export const NOT_RATED: { name: string; reason: string; sources: Source[] }[] = [
   {
-    name: "Stable, Codex and other announced stablecoin chains",
+    name: "Stable",
     reason:
-      "Announced or early-stage stablecoin chains with no meaningful settlement history at the review date. They are tracked for the next review, and stay unrated for now.",
-    sources: [S.coindeskTempo],
+      "Mainnet and the STABLE token launched on 8 December 2025 with a named foundation, so it is live rather than announced; this entry is itself a correction. Its stablecoin supply stood at about $59m against DefiLlama on 14 December 2026, and no analytics-vendor coverage or accountability evidence has been checked yet. A candidate for a full entry at the next review once that evidence is in.",
+    sources: [S.stableLaunch, S.llamaStables],
+  },
+  {
+    name: "Codex",
+    reason:
+      "Mainnet launched on 24 June 2025 with native USDC support, so it is also live rather than announced; this entry is a correction too. Its own reporting of FX-platform volume exceeding $1bn a month is not yet independently checked, and no analytics-vendor coverage, illicit-exposure or accountability evidence has been reviewed. A candidate for a full entry at the next review once that evidence is in.",
+    sources: [S.codexUsdc],
   },
 ];
 

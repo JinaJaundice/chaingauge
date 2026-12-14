@@ -39,6 +39,28 @@ export const ACTION_LABEL: Record<ActionKind, string> = {
 
 export const CHANGELOG: ChangeEntry[] = [
   {
+    date: "2026-12-14",
+    kind: "coverage",
+    title: "Stable and Codex are live chains; the NOT_RATED entries describing them as announced are corrected and split",
+    detail:
+      "Both chains were carried under one NOT_RATED entry describing them as announced or early-stage. Stable's mainnet, STABLE token and foundation launched on 8 December 2025, and Codex's mainnet launched on 24 June 2025 with native USDC support; neither description held. The entry is split in two. Stable carries a stablecoin supply of about $59m against DefiLlama on 14 December 2026; Codex reports FX-platform volume exceeding $1bn a month, a figure this review has not independently checked. Neither has analytics-vendor coverage, illicit-exposure or accountability evidence reviewed yet, so neither is rated this week; both are candidates for a full entry once that evidence is in.",
+  },
+  {
+    date: "2026-12-14",
+    kind: "correction",
+    title: "Vendor coverage claims re-checked: Chainalysis now states a count that disagrees further with its own Reactor page, and TRM Labs' index has grown to 191 chains",
+    detail:
+      "Chainalysis's blockchain-intelligence page now states 533 chains supported, against 27+ blockchains on its Reactor product page; the two figures disagreed before (29 against 27 or more) and disagree more now. TRM Labs' browsable index carries 191 chains as at 14 December 2026, up from 189 on 14 August, against a headline claim of 190+ and a meta description of 180+ that disagree with each other. Elliptic's list remains behind a customer login, unchanged since it moved there in June 2026. The Method page's vendor-coverage section is updated with the current figures.",
+  },
+  {
+    date: "2026-12-14",
+    kind: "correction",
+    title: "Stablecoin supply figures for Tron, Solana, BNB Chain and Hyperliquid re-checked against DefiLlama",
+    detail:
+      "Checked against DefiLlama's live stablecoin-by-chain figures: Tron's supply is about $92bn (was $93bn), now roughly 33% of all stablecoins (was 34%); Solana rose from about $12bn to about $13bn; BNB Chain rose from about $12.5bn to about $13bn, so the two are now close to level; Hyperliquid fell from about $5.8bn to about $5.7bn, still larger than Base (about $4.9bn) or Arbitrum (about $3.6bn), so that comparison still holds. No factor level changes; these are exposure-scale figures. `reviewed` is bumped on the four chains.",
+    chains: ["tron", "solana", "bnb", "hyperliquid"],
+  },
+  {
     date: "2026-12-07",
     kind: "rating",
     title: "Robinhood Chain's no-record illicit rating moved to caution; a $18.43m rug-pull operation and a $2m exchange bug are now a record",

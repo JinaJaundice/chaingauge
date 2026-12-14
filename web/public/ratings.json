@@ -568,7 +568,7 @@
    "ticker": "TRX",
    "category": "l1",
    "asAt": "2026-08-18",
-   "reviewed": "2026-12-07",
+   "reviewed": "2026-12-14",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -623,7 +623,7 @@
    "ticker": "SOL",
    "category": "l1",
    "asAt": "2026-08-18",
-   "reviewed": "2026-12-07",
+   "reviewed": "2026-12-14",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -678,7 +678,7 @@
    "ticker": "BNB",
    "category": "l1",
    "asAt": "2026-08-18",
-   "reviewed": "2026-12-07",
+   "reviewed": "2026-12-14",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -2493,7 +2493,7 @@
    "ticker": "HYPE",
    "category": "l1",
    "asAt": "2026-08-18",
-   "reviewed": "2026-12-07",
+   "reviewed": "2026-12-14",
    "factors": {
     "traceability": {
      "level": "clear",
