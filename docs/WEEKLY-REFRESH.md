@@ -27,10 +27,12 @@ pair replaced the local scheduled task of the same purpose on 18 August 2026.
 5. Do not run checks or crawlers against the live site. Build locally and check
    `dist`. Opening third-party source pages is the job; hammering chaingauge.app
    is not.
-6. Anything you write follows the site's prose register: measured, hedged, flowing
-   sentences that stay linear; no em-dashes; no "X, not Y" constructions; no
-   marketing adjectives; UK English. `npm --prefix web run prose` enforces part of
-   this and must pass.
+6. Anything you write follows the house voice in the section "House style" of
+   `CLAUDE.md`. Copy on the site keeps to short plain sentences of about 10 to 18
+   words that stay linear, with a source for each hard fact and one hedge at most
+   for a claim, at the word where the doubt lives. It takes no dash, no semicolon,
+   no "X, not Y" construction and no marketing adjective, in UK English.
+   `npm --prefix web run prose` enforces part of this and must pass.
 
 ## The checklist, in order
 
@@ -137,8 +139,10 @@ refresh run or Sooraj.
 3. **Sources and dates.** A citation's publisher comes from the URL host.
    `reviewed` and `asAt` dates move only where the evidence was actually
    re-checked. Every change has a changelog entry with its date and reason.
-4. **Register and boundary.** New prose reads like the Method page: measured,
-   linear, no em-dashes. The site states consequences, never instructions.
+4. **Register and boundary.** New prose follows the section "House style" of
+   `CLAUDE.md`: short plain sentences that stay linear, one hedge at most for a
+   claim, and no dash or semicolon. The site states consequences, never
+   instructions.
 5. **Gates.** Typecheck, lint, tests, `prose`, `source:check`, `check:api` and build all
    pass on the branch as fetched, and so does `design:check` where the pull request
    says it could run.
