@@ -175,9 +175,9 @@ export function Methodology() {
         </p>
         <div className="mt-3 grid gap-2 lg:grid-cols-3">
           {[
-            ["Chainalysis", "No list of chains anywhere on the public site. Its blockchain-intelligence page now states a single count, 533 chains supported, while its Reactor product page puts tracing at 27+ blockchains, a wider gap than the 29 against 27 or more we found on 14 August 2026. Neither page names a chain, and the documentation sits behind a customer login."],
-            ["TRM Labs", "Publishes a browsable index with a page for every chain it covers, 191 of them as at 14 December 2026 (up from 189 on 14 August), against a headline claim of 190+ and a meta description of 180+ that disagree with each other. This entry is a correction: when we looked on 4 August we found no public list and said so here."],
-            ["Elliptic", "Listed 62 networks publicly until a date between 10 and 16 June 2026, then moved the list behind a customer login. Checked again on 14 December 2026: still behind login. The last public version survives only in web archive snapshots."],
+            ["Chainalysis", "No list of chains anywhere on the public site. Its blockchain-intelligence page still states a single count, 533 chains supported; its Reactor product page now repeats that 533+ figure in its own feature description, but Reactor's FAQ still answers 27+ blockchains, so the disagreement found on 14 December 2026 has moved from being between two pages to sitting within one. Neither page names a chain, and the documentation sits behind a customer login."],
+            ["TRM Labs", "Publishes a browsable index with a page for every chain it covers, still 191 of them as at 21 December 2026, against a headline claim of 190+ and a meta description of 180+ that still disagree with each other."],
+            ["Elliptic", "Listed 62 networks publicly until a date between 10 and 16 June 2026, then moved the list behind a customer login. Checked again on 21 December 2026: still behind login. The last public version survives only in web archive snapshots."],
           ].map(([who, what]) => (
             <div key={who} className="panel rounded-md px-4 py-3">
               <div className="text-sm font-semibold text-ink">{who}</div>

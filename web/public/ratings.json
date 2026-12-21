@@ -568,7 +568,7 @@
    "ticker": "TRX",
    "category": "l1",
    "asAt": "2026-08-18",
-   "reviewed": "2026-12-14",
+   "reviewed": "2026-12-21",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -623,7 +623,7 @@
    "ticker": "SOL",
    "category": "l1",
    "asAt": "2026-08-18",
-   "reviewed": "2026-12-14",
+   "reviewed": "2026-12-21",
    "factors": {
     "traceability": {
      "level": "clear",

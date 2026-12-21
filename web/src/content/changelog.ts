@@ -39,6 +39,21 @@ export const ACTION_LABEL: Record<ActionKind, string> = {
 
 export const CHANGELOG: ChangeEntry[] = [
   {
+    date: "2026-12-21",
+    kind: "coverage",
+    title: "Stable and Codex now have confirmed analytics-vendor coverage; still not rated",
+    detail:
+      "Last week's entry left the analytics-coverage question open for both chains. TRM Labs now publishes a coverage page naming Stable directly, offering tracing, wallet screening, monitoring and entity attribution; Codex has confirmed coverage from both TRM Labs (wallet screening) and Elliptic, which named Codex as its 50th blockchain integration, covering screening, compliance risk assessments and cross-chain monitoring. Chainalysis has not stated a public position on either chain. Stable's stablecoin supply has fallen to about $48m against DefiLlama, down from about $59m a week earlier; Codex's own figure stands at about $2.6m, well short of the FX-platform volume above $1bn a month its own reporting claims, a figure still not independently checked. Illicit-exposure and accountability evidence, including where each operator is incorporated and answerable, has still not been reviewed, so neither chain is rated this week.",
+  },
+  {
+    date: "2026-12-21",
+    kind: "correction",
+    title: "Stablecoin supply figures for Tron and Solana re-checked against DefiLlama",
+    detail:
+      "Checked against DefiLlama's live stablecoin-by-chain figures: Tron's supply is about $90bn (was $92bn), still roughly 33% of all stablecoins against a $277bn market total; Solana fell from about $13bn to about $12bn. BNB Chain (about $13bn) and Hyperliquid (about $5.7bn, still larger than Base or Arbitrum) were re-checked and have not moved enough to change the rounded figures already on the page, so neither is edited or has `reviewed` bumped this week. No factor level changes; these are exposure-scale figures. `reviewed` is bumped on Tron and Solana.",
+    chains: ["tron", "solana"],
+  },
+  {
     date: "2026-12-14",
     kind: "coverage",
     title: "Stable and Codex are live chains; the NOT_RATED entries describing them as announced are corrected and split",

@@ -84,6 +84,9 @@ const S = {
   coindeskTempo: { name: "Tempo mainnet goes live, via CoinDesk", url: "https://www.coindesk.com/tech/2026/03/18/stripe-led-payments-blockchain-tempo-goes-live-with-protocol-for-ai-agents", kind: "secondary" } as Source,
   stableLaunch: { name: "Stable, a Bitfinex-backed Layer 1 using Tether's USDT for gas, launches mainnet and native token, via The Block", url: "https://www.theblock.co/post/381688/stable-launches-mainnet-native-token-foundation", kind: "secondary" } as Source,
   codexUsdc: { name: "Circle, USDC and CCTP V2 now live on Codex", url: "https://www.circle.com/blog/now-available-usdc-and-cctp-v2-on-codex", kind: "primary" } as Source,
+  trmStableCoverage: { name: "TRM Labs, Stable (STBL) blockchain coverage", url: "https://www.trmlabs.com/blockchain-coverage/stable", kind: "primary" } as Source,
+  trmCodexCoverage: { name: "TRM Labs, Codex blockchain coverage", url: "https://www.trmlabs.com/blockchain-coverage/codex", kind: "primary" } as Source,
+  ellipticCodex: { name: "Elliptic, 50th blockchain integration marks Codex coverage", url: "https://www.elliptic.co/media-center/elliptic-marks-milestone-50th-blockchain-integration-with-codex", kind: "primary" } as Source,
   ledgerTempo: { name: "Stripe and Paradigm launch Tempo, via Ledger Insights", url: "https://www.ledgerinsights.com/stripe-paradigm-launch-tempo-blockchain-alongside-machine-payments-standard/", kind: "secondary" } as Source,
   tempoSite: { name: "Tempo, the project's own documentation", url: "https://tempo.xyz/", kind: "primary" } as Source,
   llamaPlasma: { name: "DefiLlama, Plasma value locked (live)", url: "https://defillama.com/chain/Plasma", kind: "primary" } as Source,
@@ -411,7 +414,7 @@ export const CHAINS: Chain[] = [
     exposure: {
       tier: "mainstream",
       where: "The single largest USDT settlement rail, so it appears in payment and remittance flows whether or not a firm chose it.",
-      scale: { label: "Stablecoin supply", value: "About $92bn, roughly 33% of all stablecoins", level: "elevated", source: S.llamaStables },
+      scale: { label: "Stablecoin supply", value: "About $90bn, roughly 33% of all stablecoins", level: "elevated", source: S.llamaStables },
     },
     residual: {
       note: "The freeze record is the strongest here and it is also reactive: value moves first and is frozen afterwards, which makes it a recovery mechanism, arriving after the fact.",
@@ -438,14 +441,14 @@ export const CHAINS: Chain[] = [
       adverseMedia: { level: "elevated", rationale: "The founder has sat in sustained adverse reporting since the SEC's 2023 fraud and wash-trading suit, and the 2026 resolution, in which the claims were dismissed and one company paid a $10m penalty, drew further coverage of its own.", sources: [S.secTronCharged, S.sunSettlement] },
     },
     asAt: AS_AT,
-    reviewed: "2026-12-14",
+    reviewed: "2026-12-21",
   },
   {
     id: "solana", name: "Solana", ticker: "SOL", category: "l1",
     exposure: {
       tier: "mainstream",
       where: "Large stablecoin and consumer payment volumes, and near-universal exchange support.",
-      scale: { label: "Stablecoin supply", value: "About $13bn", level: "caution", source: S.llamaStables },
+      scale: { label: "Stablecoin supply", value: "About $12bn", level: "caution", source: S.llamaStables },
     },
     residual: {
       note: "Token Extensions give freeze and delegate powers only where an issuer chose to enable them, so the control you assume for USDC does not carry to the wider token set.",
@@ -471,7 +474,7 @@ export const CHAINS: Chain[] = [
       adverseMedia: { level: "clear", rationale: "The 2022 collapse of the ecosystem's largest backer drew years of coverage, but the reporting concerned the exchange, and no comparable coverage attaches to the foundation or core developers today.", sources: [] },
     },
     asAt: AS_AT,
-    reviewed: "2026-12-14",
+    reviewed: "2026-12-21",
   },
   {
     id: "bnb", name: "BNB Chain", ticker: "BNB", category: "l1",
@@ -1772,14 +1775,14 @@ export const NOT_RATED: { name: string; reason: string; sources: Source[] }[] = 
   {
     name: "Stable",
     reason:
-      "Mainnet and the STABLE token launched on 8 December 2025 with a named foundation, so it is live rather than announced; this entry is itself a correction. Its stablecoin supply stood at about $59m against DefiLlama on 14 December 2026, and no analytics-vendor coverage or accountability evidence has been checked yet. A candidate for a full entry at the next review once that evidence is in.",
-    sources: [S.stableLaunch, S.llamaStables],
+      "Mainnet and the STABLE token launched on 8 December 2025 with a named foundation. Its stablecoin supply has fallen to about $48m against DefiLlama on 21 December 2026, down from about $59m a week earlier. TRM Labs now publishes a coverage page naming Stable directly, offering tracing, wallet screening, monitoring and entity attribution, which answers the analytics-coverage question open at the last review; Chainalysis and Elliptic have not stated a public position. Illicit-exposure and accountability evidence, including where the Stable Foundation is incorporated and how it answers to token holders, has still not been checked. A candidate for a full entry once that remaining evidence is in.",
+    sources: [S.stableLaunch, S.llamaStables, S.trmStableCoverage],
   },
   {
     name: "Codex",
     reason:
-      "Mainnet launched on 24 June 2025 with native USDC support, so it is also live rather than announced; this entry is a correction too. Its own reporting of FX-platform volume exceeding $1bn a month is not yet independently checked, and no analytics-vendor coverage, illicit-exposure or accountability evidence has been reviewed. A candidate for a full entry at the next review once that evidence is in.",
-    sources: [S.codexUsdc],
+      "Mainnet launched on 24 June 2025 with native USDC support. Both TRM Labs (wallet screening) and Elliptic (screening, compliance risk assessments and cross-chain monitoring, announced as its 50th blockchain integration) now confirm coverage, which answers the analytics-coverage question open at the last review; Chainalysis has not stated a public position. Its stablecoin supply stands at about $2.6m against DefiLlama on 21 December 2026, well short of the FX-platform volume above $1bn a month its own reporting claims, and that volume claim is still not independently checked. Illicit-exposure and accountability evidence has still not been reviewed. A candidate for a full entry once that remaining evidence is in.",
+    sources: [S.codexUsdc, S.trmCodexCoverage, S.ellipticCodex, S.llamaStables],
   },
 ];
 
