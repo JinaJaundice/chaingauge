@@ -1313,12 +1313,12 @@ export const CHAINS: Chain[] = [
       coverage: { level: "caution", rationale: "Transparent Firo is traceable; shielded activity is not, and coverage is thin. No third-party registry maps this chain, so nothing here is independently checkable.", sources: [S.notabene] },
       illicit: { level: "caution", rationale: "A dedicated privacy coin, subject to the same AEC delisting and sanctions pressure.", sources: [S.aecRestriction] },
       controls: { level: "elevated", rationale: "No issuer freeze or clawback.", sources: [] },
-      travelRule: { level: "elevated", rationale: "Not listed in Notabene's Travel Rule registry, which maps 304 networks, so a sending firm may have no route to attach originator and beneficiary data for this chain.", sources: [S.notabene] },
+      travelRule: { level: "elevated", rationale: "Not listed in Notabene's Travel Rule registry, which maps 311 networks, so a sending firm may have no route to attach originator and beneficiary data for this chain.", sources: [S.notabene] },
       accountability: { level: "caution", rationale: "A named team exists, but the anonymity-enhancing design faces EU restriction from 2027.", sources: [S.aecRestriction] },
       adverseMedia: { level: "caution", rationale: "Recurs in privacy-coin delisting decisions and the reporting around them.", sources: [S.privacyCoins] },
     },
     asAt: AS_AT,
-    reviewed: "2026-11-09",
+    reviewed: "2026-12-28",
   },
   {
     id: "monero", name: "Monero", ticker: "XMR", category: "privacy",
@@ -1698,7 +1698,7 @@ export const CHAINS: Chain[] = [
     exposure: {
       tier: "emerging",
       where: "Stock tokens and retail crypto activity from a listed US broker's customer base, so it reaches firms through retail payment and withdrawal flows.",
-      scale: { label: "Value locked", value: "About $930m, up from $540m within the chain's first two months", level: "caution", source: S.llamaChains },
+      scale: { label: "Value locked", value: "About $1.0bn, up from $930m three weeks earlier", level: "caution", source: S.llamaChains },
     },
     residual: {
       note: "A young rollup whose activity has no baseline yet, so monitoring thresholds will be guesses for some time, and the sequencer is a single commercial operator.",
@@ -1711,19 +1711,19 @@ export const CHAINS: Chain[] = [
       covStat("TRM publishes support; others not yet", "caution"),
       privStat("None (transparent)", "clear"),
       ctrlStat("Issuer-controlled stock tokens", "clear", S.robinhoodMainnet),
-      trStat("Early (7 registry assets)", "caution"),
+      trStat("Early (9 registry assets)", "caution"),
     ],
     ratings: {
       traceability: { level: "clear", rationale: "Transparent EVM rollup ledger.", sources: [] },
       coverage: { level: "caution", rationale: "TRM publishes coverage; the other majors do not yet state a position, and attribution depth is early.", sources: [S.trmRobinhood] },
       illicit: { level: "caution", rationale: "An on-chain investigation, corroborated in part by The Block, traced $18.43m across 53 memecoin launches between July and September 2026 to a single rug-pull operation that exploited an anti-sniping tax exemption on the Pons V2 launch platform. Separately, an accounting bug on the Arcus exchange let a user withdraw about $2m on 9 and 10 November 2026, patched within an hour and reimbursed from treasury with no user balances affected. Both are a record where there was none before, short of a measured concentration against total chain volume.", sources: [S.robinhoodRugPull, S.robinhoodArcusBug] },
       controls: { level: "caution", rationale: "Stock tokens are issuer-controlled instruments, which is a strong control surface, but the wider token set is young and enforcement precedent does not exist yet.", sources: [S.robinhoodMainnet] },
-      travelRule: { level: "caution", rationale: "Listed in Notabene's Travel Rule registry with 7 assets mapped, up from 3, so identity tooling is still early.", sources: [S.notabene] },
+      travelRule: { level: "caution", rationale: "Listed in Notabene's Travel Rule registry with 9 assets mapped, up from 7, so identity tooling is still early.", sources: [S.notabene] },
       accountability: { level: "clear", rationale: "A listed, regulated US operator with clear jurisdiction; unusually reachable for a public chain.", sources: [S.robinhoodMainnet] },
       adverseMedia: { level: "caution", rationale: "The group's crypto arm paid a $30m NYDFS penalty in 2022 for anti-money laundering and cybersecurity failures; the case is historic and remediated, and it remains the main adverse item on the operator.", sources: [S.dfsRobinhood] },
     },
     asAt: AS_AT,
-    reviewed: "2026-12-07",
+    reviewed: "2026-12-28",
   },
 
   // ---- Added 9 November 2026 --------------------------------------------------
@@ -1735,7 +1735,7 @@ export const CHAINS: Chain[] = [
     exposure: {
       tier: "emerging",
       where: "Institutional stablecoin settlement and tokenised real-world assets; a bank or asset manager is more likely to meet it through a named validator relationship than through retail flow.",
-      scale: { label: "Stablecoin supply", value: "About $1.3bn in its first two months", level: "caution", source: S.llamaStables },
+      scale: { label: "Stablecoin supply", value: "About $1.9bn, up from $1.3bn at the last review", level: "caution", source: S.llamaStables },
     },
     residual: {
       note: "Consensus sits with a short list of named institutions rather than an open validator set, so the exposure that remains is concentration in who can propose and finalise a block rather than anonymity.",
@@ -1743,25 +1743,25 @@ export const CHAINS: Chain[] = [
     },
     facts: { consensus: "Permissioned validator set", model: "EVM L1", launched: "16 September 2026 (public mainnet)", steward: "Circle, a US-listed, regulated stablecoin issuer" },
     summary: "Circle's own layer 1, built for stablecoin settlement with gas paid in USDC and a founding validator set that includes BlackRock, DTCC, Visa, Mastercard and Standard Chartered. Public mainnet opened on 16 September 2026, after this site held it back as announced-only.",
-    deployment: "The validator set is the control: a short list of named, regulated institutions propose and finalise blocks, and Circle enforces its USDC blocklist at the protocol level rather than only in the token contract. The trade-off is maturity: the chain is two months into public mainnet, so analytics attribution and Travel Rule tooling are still early. Confirm your provider covers it before relying on screening.",
+    deployment: "The validator set is the control: a short list of named, regulated institutions propose and finalise blocks, and Circle enforces its USDC blocklist at the protocol level rather than only in the token contract. The trade-off is maturity: the chain is three and a half months into public mainnet, so analytics attribution and Travel Rule tooling are still early. Confirm your provider covers it before relying on screening.",
     stats: [
       covStat("Elliptic confirmed; others unstated", "caution"),
       privStat("None (transparent)", "clear"),
       ctrlStat("Native USDC blocklist, enforced at runtime", "clear", S.arcDocs),
-      trStat("Early (3 registry assets)", "caution"),
+      trStat("Early (4 registry assets)", "caution"),
       { label: "Founding validators", value: "BlackRock, DTCC, Visa, Mastercard, Standard Chartered and 6 more", level: "clear", source: S.arcMainnet },
     ],
     ratings: {
       traceability: { level: "clear", rationale: "Arc is a transparent EVM ledger whose documentation lists indexers and block explorers for its public block data.", sources: [S.arcDocs] },
-      coverage: { level: "caution", rationale: "Elliptic confirmed analytics coverage during Arc's testnet. Chainalysis and TRM have not stated a public position yet, and the chain is two months into public mainnet.", sources: [S.ellipticArc] },
+      coverage: { level: "caution", rationale: "Elliptic confirmed analytics coverage during Arc's testnet. Chainalysis has not stated a public position yet. A page on TRM Labs' site now names a chain called Arc, but it does not say that this is Circle's Arc rather than an unrelated chain of the same name, so it is not cited here until that is confirmed.", sources: [S.ellipticArc] },
       illicit: { level: "clear", rationale: "Public mainnet opened on 16 September 2026; nobody has measured a track record yet.", sources: [], basis: "no-record" },
       controls: { level: "clear", rationale: "Arc's documentation states that the USDC blocklist is enforced at runtime and that a value transfer to or from a blocklisted address reverts.", sources: [S.arcDocs] },
-      travelRule: { level: "caution", rationale: "Listed in Notabene's Travel Rule registry with 3 assets mapped, so identity tooling is early.", sources: [S.notabene] },
+      travelRule: { level: "caution", rationale: "Listed in Notabene's Travel Rule registry with 4 assets mapped, up from 3, so identity tooling is early.", sources: [S.notabene] },
       accountability: { level: "clear", rationale: "Circle is a US-listed, regulated stablecoin issuer, and consensus is held by named institutions including BlackRock, DTCC, Visa, Mastercard and Standard Chartered, an unusually reachable validator set for a public chain.", sources: [S.arcMainnet, S.arcLaunch] },
       adverseMedia: { level: "clear", rationale: "No sustained adverse reporting about the network or the organisations behind it; coverage is product and market news.", sources: [] },
     },
     asAt: AS_AT,
-    reviewed: "2026-11-09",
+    reviewed: "2026-12-28",
   },
 ];
 
@@ -1775,13 +1775,13 @@ export const NOT_RATED: { name: string; reason: string; sources: Source[] }[] = 
   {
     name: "Stable",
     reason:
-      "Mainnet and the STABLE token launched on 8 December 2025 with a named foundation. Its stablecoin supply has fallen to about $48m against DefiLlama on 21 December 2026, down from about $59m a week earlier. TRM Labs now publishes a coverage page naming Stable directly, offering tracing, wallet screening, monitoring and entity attribution, which answers the analytics-coverage question open at the last review; Chainalysis and Elliptic have not stated a public position. Illicit-exposure and accountability evidence, including where the Stable Foundation is incorporated and how it answers to token holders, has still not been checked. A candidate for a full entry once that remaining evidence is in.",
+      "Mainnet and the STABLE token launched on 8 December 2025 with a named foundation. Its stablecoin supply has fallen to about $46m against DefiLlama on 28 December 2026, down from about $48m a week earlier. TRM Labs publishes a coverage page naming Stable directly, offering tracing, wallet screening, monitoring and entity attribution, which answers the analytics-coverage question open at an earlier review. Chainalysis and Elliptic have not stated a public position. Illicit-exposure and accountability evidence, including where the Stable Foundation is incorporated and how it answers to token holders, has still not been checked. A candidate for a full entry once that remaining evidence is in.",
     sources: [S.stableLaunch, S.llamaStables, S.trmStableCoverage],
   },
   {
     name: "Codex",
     reason:
-      "Mainnet launched on 24 June 2025 with native USDC support. Both TRM Labs (wallet screening) and Elliptic (screening, compliance risk assessments and cross-chain monitoring, announced as its 50th blockchain integration) now confirm coverage, which answers the analytics-coverage question open at the last review; Chainalysis has not stated a public position. Its stablecoin supply stands at about $2.6m against DefiLlama on 21 December 2026, well short of the FX-platform volume above $1bn a month its own reporting claims, and that volume claim is still not independently checked. Illicit-exposure and accountability evidence has still not been reviewed. A candidate for a full entry once that remaining evidence is in.",
+      "Mainnet launched on 24 June 2025 with native USDC support. Both TRM Labs (wallet screening) and Elliptic (screening, compliance risk assessments and cross-chain monitoring, announced as its 50th blockchain integration) confirm coverage, which answers the analytics-coverage question open at an earlier review. Chainalysis has not stated a public position. Its stablecoin supply stands at about $2.6m against DefiLlama on 28 December 2026, unchanged on the week and well short of the FX-platform volume above $1bn a month its own reporting claims, a volume claim still not independently checked. Illicit-exposure and accountability evidence has still not been reviewed. A candidate for a full entry once that remaining evidence is in.",
     sources: [S.codexUsdc, S.trmCodexCoverage, S.ellipticCodex, S.llamaStables],
   },
 ];

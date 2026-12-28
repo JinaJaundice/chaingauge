@@ -39,6 +39,29 @@ export const ACTION_LABEL: Record<ActionKind, string> = {
 
 export const CHANGELOG: ChangeEntry[] = [
   {
+    date: "2026-12-28",
+    kind: "correction",
+    title: "Chainalysis dropped the 533+ figure from its Reactor page, so the vendor-coverage disagreement moved back between two pages",
+    detail:
+      "Checked again this week: Chainalysis's blockchain-intelligence page still states 533 chains supported, but its Reactor product page no longer repeats that figure in its own feature description, which now states no count at all. Reactor's FAQ still answers 27+ blockchains. Last week the disagreement sat inside the Reactor page itself. This week it sits between the two pages again. TRM Labs' browsable index is unchanged at 191 chains against its 190+ and 180+ claims. Elliptic's documentation page now redirects to a help centre article, which still needs a login, so the substance is unchanged. The Method page's vendor-coverage section is updated.",
+  },
+  {
+    date: "2026-12-28",
+    kind: "correction",
+    title: "The Notabene registry has grown to 311 networks and 3,667 assets, and TON and Firo are still outside it in the same way",
+    detail:
+      "A full recheck against the live registry found 311 networks and 3,667 assets, up from 310 and 3,650 a week earlier, ordinary growth. TON's Travel Rule mapping stands at 14 assets, unchanged, and still carries the Elliptic-field placeholder on 11 of them and a blank on the other 3. Firo still does not appear in the registry at all, with only a Binance-Peg wrapped version listed under BNB Chain. The Chainalysis field's fill rate is unchanged at 98.7% and still carries no chain-specific signal. The Elliptic field's fill rate moved from 74.7% to 74.8% on the larger registry, with the same placeholder in about 99% of its filled values. Firo's Travel Rule rationale still named the registry's network count as 304, a figure two recounts out of date, and is corrected to 311. The Method page's counts are updated to match.",
+    chains: ["firo"],
+  },
+  {
+    date: "2026-12-28",
+    kind: "correction",
+    title: "Arc and Robinhood Chain's Notabene Travel Rule counts and value-locked figures re-checked, and Arc's deployment note was two recounts stale",
+    detail:
+      "Arc's mapped Travel Rule assets rose from 3 to 4 (adding Circle Wrapped BTC) and its stablecoin supply rose to about $1.9bn from the $1.3bn recorded two months after mainnet. The deployment note and coverage rationale still said the chain was two months into public mainnet, and it is now three and a half months in, so both are corrected. A page on TRM Labs' site now names a chain called Arc, but it gives no detail tying it to Circle's chain rather than an unrelated network of the same name, so it is not cited as coverage until that is confirmed. Sooraj's judgement is needed on whether TRM's own support channel can settle this. Robinhood Chain's mapped Travel Rule assets rose from 7 to 9, and its value locked rose to about $1.0bn from $930m three weeks earlier. No rating level moved on either chain. `reviewed` is bumped on both.",
+    chains: ["arc", "robinhood"],
+  },
+  {
     date: "2026-12-21",
     kind: "coverage",
     title: "Stable and Codex now have confirmed analytics-vendor coverage; still not rated",

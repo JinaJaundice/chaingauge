@@ -2273,7 +2273,7 @@
    "ticker": "FIRO",
    "category": "privacy",
    "asAt": "2026-08-18",
-   "reviewed": "2026-11-09",
+   "reviewed": "2026-12-28",
    "factors": {
     "traceability": {
      "level": "elevated",
@@ -2297,7 +2297,7 @@
     },
     "travelRule": {
      "level": "elevated",
-     "rationale": "Not listed in Notabene's Travel Rule registry, which maps 304 networks, so a sending firm may have no route to attach originator and beneficiary data for this chain.",
+     "rationale": "Not listed in Notabene's Travel Rule registry, which maps 311 networks, so a sending firm may have no route to attach originator and beneficiary data for this chain.",
      "basis": "observed"
     },
     "accountability": {
@@ -2933,7 +2933,7 @@
    "ticker": "RHC",
    "category": "l2",
    "asAt": "2026-08-18",
-   "reviewed": "2026-12-07",
+   "reviewed": "2026-12-28",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -2957,7 +2957,7 @@
     },
     "travelRule": {
      "level": "caution",
-     "rationale": "Listed in Notabene's Travel Rule registry with 7 assets mapped, up from 3, so identity tooling is still early.",
+     "rationale": "Listed in Notabene's Travel Rule registry with 9 assets mapped, up from 7, so identity tooling is still early.",
      "basis": "observed"
     },
     "accountability": {
@@ -2988,7 +2988,7 @@
    "ticker": "ARC",
    "category": "payment",
    "asAt": "2026-08-18",
-   "reviewed": "2026-11-09",
+   "reviewed": "2026-12-28",
    "factors": {
     "traceability": {
      "level": "clear",
@@ -2997,7 +2997,7 @@
     },
     "coverage": {
      "level": "caution",
-     "rationale": "Elliptic confirmed analytics coverage during Arc's testnet. Chainalysis and TRM have not stated a public position yet, and the chain is two months into public mainnet.",
+     "rationale": "Elliptic confirmed analytics coverage during Arc's testnet. Chainalysis has not stated a public position yet. A page on TRM Labs' site now names a chain called Arc, but it does not say that this is Circle's Arc rather than an unrelated chain of the same name, so it is not cited here until that is confirmed.",
      "basis": "observed"
     },
     "illicit": {
@@ -3012,7 +3012,7 @@
     },
     "travelRule": {
      "level": "caution",
-     "rationale": "Listed in Notabene's Travel Rule registry with 3 assets mapped, so identity tooling is early.",
+     "rationale": "Listed in Notabene's Travel Rule registry with 4 assets mapped, up from 3, so identity tooling is early.",
      "basis": "observed"
     },
     "accountability": {
